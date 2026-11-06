@@ -1,5 +1,7 @@
 ##Admob
 google.com, pub-2397464549756746, DIRECT, f08c47fec0942fa0
+## Admob Legends
+google.com, pub-6164001457341180, DIRECT, f08c47fec0942fa0
 ## Pangle
 
 pangleglobal.com,5021324,DIRECT
